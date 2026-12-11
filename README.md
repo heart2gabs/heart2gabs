@@ -10,9 +10,13 @@ exploring **Google Antigravity** & bringing ideas to life.
 <img src="https://img.shields.io/badge/Gaming-C7B8EC?style=flat-square" />
 <img src="https://img.shields.io/badge/K--pop-F5BDD8?style=flat-square" />
 
+<br><br>
+
 **✦ currently creating**
 
 [**down2u**](https://github.com/heart2gabs/down2u) — a minimal media downloader for Windows.
+
+<br>
 
 <img src="https://img.shields.io/badge/Hearts2Hearts-F1BFDF?style=flat-square&logo=spotify&logoColor=2B2238" />
 
